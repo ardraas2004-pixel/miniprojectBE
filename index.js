@@ -1,18 +1,20 @@
-const jsonserver =require('json-server')
-// import jsonserver that  is  already installed
+const jsonserver = require("json-server");
+// importinstalled json server  json server
 
-const server =  jsonserver.create()
-// create a server using json server
+const server = jsonserver.create();
+// Returns an Express server creates a server using json server
 
-server.use(jsonserver.defaults())
-// returns middlewares used by JSON middlewares
-// middlewares-json parsing, securties...
+server.use(jsonserver.defaults());
+// Returns middlewares used by JSON Server.\
+// middlewares - json parsing.. , securites..
 
-const route = jsonserver.router('db.json')
-// tells that where the data to be stored
+const route = jsonserver.router("db.json");
+// tells datas to be stored
+// Either a path to a json file (e.g. 'db.json') or an object in memory.
 
-server.use(route)
+server.use(route);
+// server uses route
 
-server.listen(3000,()=>{
-    console.log('server is running in port',3000)
-})
+server.listen(3000, () => {
+  console.log("server is runing in port", 3000);
+});
