@@ -1,0 +1,41 @@
+{
+  "trips": [
+    {
+      "tripName": "Snowy Days ",
+      "destination": "Manali",
+      "startDate": "2027-01-01",
+      "endDate": "2027-01-10",
+      "budget": "24000",
+      "description": "cozy coffeee",
+      "id": "pxLrYEz1GsQ"
+    },
+    {
+      "tripName": "shimla dairies",
+      "destination": "shimla",
+      "startDate": "2027-02-04",
+      "endDate": "2027-02-08",
+      "budget": "20000",
+      "description": "cozyy coffee,misty mountains",
+      "id": "svMEiD0B5dE"
+    },
+    {
+      "tripName": "Royal rajasthan tour",
+      "destination": "jaipur",
+      "startDate": "2026-12-03",
+      "endDate": "2027-12-07",
+      "budget": "15000",
+      "description": "exploring hawa mahal, amer fort , city palace, traditional markets",
+      "id": "gcZbSrhVaQQ"
+    },
+    {
+      "tripName": "paradise journey",
+      "destination": "srinagar, kashmir",
+      "startDate": "2027-02-11",
+      "endDate": "2027-02-20",
+      "budget": "35000",
+      "description": "isiting Dal Lake, enjoying Shikara rides, exploring beautiful gardens and experiencing the snow-covered valleys.",
+      "id": "tTskPtjLXt4"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
